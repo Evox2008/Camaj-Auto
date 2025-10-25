@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camaj Auto Service - 50 Years of Expert Repair in Walled Lake</title>
+  
+  <!-- Tailwind CSS CDN --><script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter --><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN --><script src="https://cdn.jsdelivr.net/npm/lucide-static@latest/dist/lucide.min.js"></script>
+  
+  <style>
+    /* This is the only custom CSS needed! 
+      It's for the on-scroll animations and custom font.
+    */
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a; /* Tailwind 'slate-900' */
+    }
+    
+    /* On-scroll animation base state */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+    }
+    
+    /* On-scroll animation visible state */
+    .is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Red Accent Color */
+    .red-accent {
+      color: #e53e3e; /* A strong, but not overly bright red for accents */
+    }
+    .bg-red-accent {
+      background-color: #e53e3e;
+    }
+    .hover\:bg-red-accent-dark:hover {
+      background-color: #c53030; /* A darker shade for hover states */
+    }
+    .border-red-accent {
+      border-color: #e53e3e;
+    }
+  </style>
+
+</head>
+<body class="bg-slate-900 text-slate-300">
+
+  <!-- 
+    Header / Navigation 
+  --><header class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-700">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      
+      <!-- 
+        *** LOGO FIX IS HERE ***
+        It now correctly says "Camaj Auto Service"
+      --><a href="#" class="text-2xl font-bold text-white">
+        Camaj <span class="red-accent">Auto Service</span>
+      </a>
+      
+      <!-- Mobile Menu Button (hidden on desktop) --><button id="mobile-menu-btn" class="md:hidden text-white">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Desktop Nav --><div class="hidden md:flex items-center space-x-6">
+        <a href="#services" class="hover:red-accent transition-colors">Services</a>
+        <a href="#about" class="hover:red-accent transition-colors">About</a>
+        <a href="#testimonials" class="hover:red-accent transition-colors">Testimonials</a>
+        <a href="#contact" class="hover:red-accent transition-colors">Contact</a>
+        <a href="tel:(248) 624-3491" class="px-5 py-2 bg-red-accent text-white rounded-md font-semibold hover:bg-red-accent-dark transition-colors">
+          Call Now
+        </a>
+      </div>
+    </nav>
+    
+    <!-- Mobile Menu (hidden by default) --><div id="mobile-menu" class="hidden md:hidden bg-slate-800 p-4">
+      <a href="#services" class="block py-2 px-3 rounded hover:bg-slate-700">Services</a>
+      <a href="#about" class="block py-2 px-3 rounded hover:bg-slate-700">About</a>
+      <a href="#testimonials" class="block py-2 px-3 rounded hover:bg-slate-700">Testimonials</a>
+      <a href="#contact" class="block py-2 px-3 rounded hover:bg-slate-700">Contact</a>
+      <a href="tel:(248) 624-3491" class="block w-full text-center mt-4 px-5 py-2 bg-red-accent text-white rounded-md font-semibold hover:bg-red-accent-dark transition-colors">
+        Call Now
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 
+      Hero Section 
+    --><section class="relative min-h-screen md:min-h-[85vh] flex items-center justify-center text-center text-white p-6 pt-24">
+      <!-- Background Image with Dark Overlay --><div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://image.pollinations.ai/prompt/A%20vintage%20garage%20interior%20with%20tools%20and%20a%20classic%20car%20being%20worked%20on.')"></div>
+      <div class="absolute inset-0 bg-black/60"></div>
+      
+      <!-- Hero Content --><div class="relative z-10" data-animate>
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">
+          50 Years of Honest, Expert Repairs
+        </h1>
+        <p class="text-xl md:text-2xl text-slate-300 mb-8 max-w-2xl mx-auto">
+          Walled Lake's most trusted auto shop, combining old-school work ethic with modern diagnostic technology.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+          <a href="#services" class="px-8 py-3 bg-red-accent text-white rounded-md font-semibold text-lg hover:bg-red-accent-dark transition-colors">
+            Our Services
+          </a>
+          <a href="#contact" class="px-8 py-3 bg-slate-700 text-white rounded-md font-semibold text-lg hover:bg-slate-600 transition-colors">
+            Get Directions
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      Services Section 
+    --><section id="services" class="py-20 bg-slate-800">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12" data-animate>
+          <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">What We Do</h2>
+          <p class="text-lg text-slate-400 max-w-xl mx-auto">Full-service repairs to keep you on the road safely.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Service 1: Oil Change --><div class="bg-slate-900 rounded-lg overflow-hidden shadow-lg" data-animate>
+            <img src="https://image.pollinations.ai/prompt/A%20mechanic%20changing%20oil%20in%20a%20car%20in%20a%20garage" alt="Oil Change Service" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold text-white mb-2">Oil & Lube</h3>
+              <p class="text-slate-400">Fast, routine oil changes and fluid checks to keep your engine healthy.</p>
+            </div>
+          </div>
+          <!-- Service 2: Tire Service --><div class="bg-slate-900 rounded-lg overflow-hidden shadow-lg" data-animate>
+            <img src="https://image.pollinations.ai/prompt/A%20mechanic%20changing%20a%20tire%20on%20a%20car%20in%20a%20garage" alt="Tire Change Service" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold text-white mb-2">Tire Services</h3>
+              <p class="text-slate-400">Sales, rotation, balancing, and repairs to ensure a smooth, safe ride.</p>
+            </div>
+          </div>
+          <!-- Service 3: Brake Repair --><div class="bg-slate-900 rounded-lg overflow-hidden shadow-lg" data-animate>
+            <img src="https://image.pollinations.ai/prompt/closeup%20shot%20of%20a%20car's%20brake%20rotor%20and%20caliper" alt="Brake Repair" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold text-white mb-2">Brake Repair</h3>
+              <p class="text-slate-400">Complete brake pad, rotor, and fluid services for your safety.</p>
+            </div>
+          </div>
+          <!-- Service 4: Engine Work --><div class="bg-slate-900 rounded-lg overflow-hidden shadow-lg" data-animate>
+            <img src="https://image.pollinations.ai/prompt/mechanic%20using%20a%20diagnostic%20tool%20on%20a%20car%20engine" alt="Engine Diagnostics" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold text-white mb-2">Engine Diagnostics</h3>
+              <p class="text-slate-400">Full diagnostics, tune-ups, and expert engine repairs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      About Section 
+    --><section id="about" class="py-24 bg-slate-900">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <!-- About Image --><div class="md:w-1/2" data-animate>
+            <img src="https://image.pollinations.ai/prompt/A%20vintage%20garage%20interior%20with%20tools%20and%20a%20classic%20car%20being%20worked%20on." alt="Mechanic Camaj in his auto shop" class="rounded-lg shadow-2xl w-full h-auto object-cover">
+          </div>
+          <!-- About Text --><div class="md:w-1/2" data-animate>
+            <span class="red-accent font-semibold">OUR STORY</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-white my-4">Experience You Can Trust</h2>
+            <p class="text-lg text-slate-300 mb-6">
+              With over 50 years of hands-on experience, our lead mechanic has seen it all. We started this shop with one goal: to provide honest, reliable auto repair to our community.
+            </col>
+            <p class="text-lg text-slate-300">
+              We're not just a shop; we're your neighbors. We combine decades of knowledge with the latest diagnostic technology to fix your car right the first time, every time.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+      Testimonials Section 
+    --><section id="testimonials" class="py-20 bg-slate-800">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-12" data-animate>
+          <h2 class="text-3xl md:text-4xl font-bold text-white mb-3">What Our Customers Say</h2>
+          <p class="text-lg text-slate-400 max-w-xl mx-auto">Our reputation is built on your trust.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 --><div class="bg-slate-900 p-8 rounded-lg shadow-lg" data-animate>
+            <i data-lucide="quote" class="red-accent w-12 h-12 mb-4"></i>
+            <p class="text-lg text-slate-300 mb-6">"Great prices, quick work!"</p>
+            <span class="font-semibold text-white">— Customer Review</span>
+          </div>
+          <!-- Testimonial 2 --><div class="bg-slate-900 p-8 rounded-lg shadow-lg" data-animate>
+            <i data-lucide="quote" class="red-accent w-12 h-12 mb-4"></i>
+            <p class="text-lg text-slate-300 mb-6">"Honest, knowledgable, good price."</p>
+            <span class="font-semibold text-white">— Customer Review</span>
+          </div>
+          <!-- Testimonial 3 --><div class="bg-slate-900 p-8 rounded-lg shadow-lg" data-animate>
+            <i data-lucide="quote" class="red-accent w-12 h-12 mb-4"></i>
+            <p class="text-lg text-slate-300 mb-6">"Great place to have your car repairs at a reasonable price."</p>
+            <span class="font-semibold text-white">— Customer Review</span>
+          </div>
+        </div>
+
+        <!-- 
+          *** NEW GOOGLE REVIEWS BUTTON ***
+          This button links directly to the Google Maps listing
+        -->
+        <div class="text-center mt-12" data-animate>
+          <a href="https://www.google.com/maps?cid=11563933376001988800" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="inline-flex items-center px-8 py-3 bg-slate-700 text-white rounded-md font-semibold text-lg hover:bg-slate-600 transition-colors">
+            <i data-lucide="star" class="w-5 h-5 mr-2 -mt-1"></i>
+            Read All Our Google Reviews
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 
+    Footer & Contact Section 
+  --><footer id="contact" class="py-24 bg-slate-900 border-t border-slate-700">
+    <div class="container mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-12">
+        
+        <!-- Column 1: Location --><div data-animate>
+          <h4 class="text-xl font-semibold text-white mb-4">Visit Us</h4>
+          
+          <div class="rounded-lg overflow-hidden mb-2 shadow-lg">
+            <iframe
+              src="https://maps.google.com/maps?q=120%20S%20Pontiac%20Trail%2C%20Walled%20Lake%2C%20MI%2048390&t=&z=15&ie=UTF8&iwloc=B&output=embed"
+              class="w-full h-80 border-0"
+              loading="lazy"
+              title="Map of Camaj Auto Service Location"
+            ></iframe>
+          </div>
+          
+          <a 
+            href="https://www.google.com/maps?cid=11563933376001988800" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="block w-full text-center mb-4 px-5 py-2 bg-red-accent text-white rounded-md font-semibold text-lg hover:bg-red-accent-dark transition-colors"
+            aria-label="View larger map (opens in new tab)"
+          >
+            View larger map
+          </a>
+
+          <p class="text-lg">
+            <a href="https://www.google.com/maps?cid=11563933376001988800" target="_blank" rel="noopener noreferrer" class="hover:red-accent">
+              120 S Pontiac Trail,
+              <br>
+              Walled Lake, MI 48390
+            </a>
+          </p> 
+        </div>
+
+        <!-- Column 2: Hours --><div data-animate>
+          <h4 class="text-xl font-semibold text-white mb-4">Opening Hours</h4>
+          
+          <ul class="space-y-2 text-lg">
+            <li id="day-Monday" class="flex justify-between transition-all duration-300">
+              <span>Monday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Tuesday" class="flex justify-between transition-all duration-300">
+              <span>Tuesday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Wednesday" class="flex justify-between transition-all duration-300">
+              <span>Wednesday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Thursday" class="flex justify-between transition-all duration-300">
+              <span>Thursday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Friday" class="flex justify-between transition-all duration-300">
+              <span>Friday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Saturday" class="flex justify-between transition-all duration-300">
+              <span>Saturday</span>
+              <span class="text-slate-400">9:00 AM – 5:00 PM</span>
+            </li>
+            <li id="day-Sunday" class="flex justify-between transition-all duration-300">
+              <span>Sunday</span>
+              <span class="text-slate-400">Closed</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Column 3: Contact --><div data-animate>
+          <h4 class="text-xl font-semibold text-white mb-4">Contact Us</h4>
+          <p class="text-lg mb-4">
+            Have a question or need a quote? Give us a call.
+          </p>
+          <a href="tel:(248) 624-3491" class="text-3xl font-bold text-white hover:red-accent transition-colors">
+            (248) 624-3491
+          </a>
+          <a href="tel:(248) 624-3491" class="mt-6 w-full block text-center px-8 py-3 bg-red-accent text-white rounded-md font-semibold text-lg hover:bg-red-accent-dark transition-colors">
+            <i data-lucide="phone" class="inline-block -mt-1 mr-2 w-5 h-5"></i>
+            Call Now
+          </a>
+        </div>
+        
+      </div>
+      
+      <!-- 
+        Copyright 
+        *** CACHE BUSTER IS HERE ***
+        Now reads 2025
+      --><div class="text-center text-slate-500 mt-20 pt-10 border-t border-slate-700">
+        &copy; 2025 Camaj Auto Service. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- 
+    Modern JavaScript 
+    (No jQuery needed)
+  --><script>
+    document.addEventListener("DOMContentLoaded", () => {
+      
+      // 1. Render all Lucide icons
+      try {
+        lucide.createIcons();
+      } catch (e) {
+        console.error("Lucide icons failed to load.", e);
+      }
+
+      // 2. Mobile Menu Toggle
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("hidden");
+        });
+      }
+
+      // 3. Set Current Year in Footer
+      // (This is now manually set to 2025 as a cache buster)
+      // const yearEl = document.getElementById("current-year");
+      // if (yearEl) {
+      //   yearEl.textContent = new Date().getFullYear();
+      // }
+
+      // 4. On-Scroll Fade-in Animations
+      const animatedElements = document.querySelectorAll("[data-animate]");
+      
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.1, // Trigger when 10% of the element is visible
+          }
+        );
+
+        animatedElements.forEach((el) => {
+          observer.observe(el);
+        });
+      } else {
+        // Fallback for very old browsers: just show all elements
+        animatedElements.forEach((el) => {
+          el.classList.add("is-visible");
+        });
+      }
+
+      // 5. Highlight Current Day's Hours
+      try {
+        // In JavaScript, Sunday is 0, Monday is 1, etc.
+        const dayNames = [
+          'Sunday', 'Monday', 'Tuesday', 'Wednesday', 
+          'Thursday', 'Friday', 'Saturday'
+        ];
+        // Get the current time in the shop's timezone (America/Detroit for Walled Lake, MI)
+        const todayInDetroit = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Detroit"}));
+        const dayName = dayNames[todayInDetroit.getDay()]; 
+        
+        // Find the list item for today
+        const todayEl = document.getElementById(`day-${dayName}`); 
+        
+        if (todayEl) {
+          // Add highlighting classes (Tailwind)
+          todayEl.classList.add('bg-slate-700', 'rounded-md', 'p-2', '-mx-2');
+          
+          // Find the span with the day name and make it bold/white
+          const daySpan = todayEl.querySelector('span:first-child');
+          if (daySpan) {
+            daySpan.classList.add('font-bold', 'text-white');
+            daySpan.classList.remove('text-slate-300'); // Remove the default gray color
+          }
+        }
+      } catch (e) {
+        console.error("Failed to highlight opening hours:", e);
+      }
+
+    });
+  </script>
+
+</body>
+</html>
+
